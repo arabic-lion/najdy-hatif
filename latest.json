@@ -1,0 +1,21 @@
+{
+ "code": 11,
+ "version": "0.3.2",
+ "apk": "NajdyPhone.apk",
+ "sha256": "1f87682d6163392b225e941c1fa02d82a29db24dc20ef130a348f3088054cf83",
+ "size": 3235685,
+ "releases": [
+  {
+   "code": 11,
+   "version": "0.3.2",
+   "ar": [
+    "الحركة كلها صارت على معيار واحد: تبدأ على طول، وتهدى بدون ما ترتد، ومدتها على قد الحركة (المفاتيح والخيارات صارت أسرع)",
+    "السحب للرجوع: لما تفلت، الصفحة تكمل بسرعة إصبعك بدل ما توقف لحظة"
+   ],
+   "en": [
+    "All motion now follows one standard: it starts right away, settles without bouncing, and takes as long as the move needs (switches and options are faster)",
+    "Swipe back: when you let go, the page carries on at your finger's speed instead of pausing"
+   ]
+  }
+ ]
+}

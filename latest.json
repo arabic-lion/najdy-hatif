@@ -1,0 +1,33 @@
+{
+ "code": 12,
+ "version": "0.4.0",
+ "apk": "NajdyPhone.apk",
+ "sha256": "1564f18828c94e86416bfba707288bc07ed96c41f31110c246d63cedd0d085d3",
+ "size": 3590103,
+ "releases": [
+  {
+   "code": 12,
+   "version": "0.4.0",
+   "ar": [
+    "يتحدث بنفسه من GitHub: نافذة لما تطلع نسخة جديدة، وتحديث تلقائي على الواي فاي ما يصير وأنت في مكالمة. الإعدادات › عن التطبيق",
+    "الإنترنت للتحديث بس: يقرا رقم آخر نسخة وينزّل التطبيق، وما يرسل شي من جوالك"
+   ],
+   "en": [
+    "Updates itself from GitHub: a prompt when a new version is out, and automatic updates on Wi-Fi that never run during a call. Settings › About",
+    "Internet is for updates only: it reads the latest version number and downloads the app, and sends nothing from your phone"
+   ]
+  },
+  {
+   "code": 11,
+   "version": "0.3.2",
+   "ar": [
+    "الحركة كلها صارت على معيار واحد: تبدأ على طول، وتهدى بدون ما ترتد، ومدتها على قد الحركة (المفاتيح والخيارات صارت أسرع)",
+    "السحب للرجوع: لما تفلت، الصفحة تكمل بسرعة إصبعك بدل ما توقف لحظة"
+   ],
+   "en": [
+    "All motion now follows one standard: it starts right away, settles without bouncing, and takes as long as the move needs (switches and options are faster)",
+    "Swipe back: when you let go, the page carries on at your finger's speed instead of pausing"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "code": 10,
+ "version": "0.3.1",
+ "apk": "NajdyPhone.apk",
+ "sha256": "f57eb8a76b180d57c63fb469cd9cb77a5a641be885962f0b654d680b7da177bb",
+ "size": 3235753,
+ "releases": [
+  {
+   "code": 10,
+   "version": "0.3.1",
+   "ar": [
+    "لما ترجع من صفحة، الصفحة اللي تحتها تبقى على المكان اللي خليتها فيه بدل ما ترجع لأولها",
+    "تبديل الدرجة أو الوضع صار ينقلب كله مرة وحدة بنعومة، بدون ألوان تتأخر عن الباقي",
+    "النوافذ والقوائم المنبثقة صارت بالطراز النجدي"
+   ],
+   "en": [
+    "Going back from a page keeps the page below where you left it instead of jumping to its top",
+    "Switching tone or mode now changes everything smoothly at once, with no colors lagging behind",
+    "Dialogs and menus are now Najdi style"
+   ]
+  }
+ ]
+}

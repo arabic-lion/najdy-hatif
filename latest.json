@@ -1,10 +1,28 @@
 {
- "code": 13,
- "version": "0.4.1",
+ "code": 14,
+ "version": "0.4.2",
  "apk": "NajdyPhone.apk",
- "sha256": "a3485dd6a77ea899c40b979012f3e84b76715aa942e3b0b8647851c8a63bbc76",
- "size": 3590795,
+ "sha256": "e83168d27a69e8660f1b8fd91521168290486b2c305b74f30ad66a1f4bd8d80a",
+ "size": 3591931,
  "releases": [
+  {
+   "code": 14,
+   "version": "0.4.2",
+   "ar": [
+    "المكالمة الواردة صارت تفتح الشاشة كاملة والجوال مفتوح (مثل سامسونج)، والبطاقة الصغيرة صارت خيار",
+    "النافذة الصغيرة صارت بطاقة مرتبة بالاسم بدون صورة، تسحبها لفوق فتصير دائرة صغيرة",
+    "الدائرة تنسحب لأي مكان وتلصق بالطرف، وتشيلها بسحبها على علامة × تحت",
+    "تيليقرام جنب واتساب في صفحة الشخص",
+    "إصلاح: زر الرد في الإشعار يفتح شاشة المكالمة، وإعادة الاتصال ما توقف بعد ما تخلص المكالمة"
+   ],
+   "en": [
+    "Incoming calls now open full screen while the phone is unlocked (like Samsung); the small card is an option",
+    "The small window is now a neat card with the name and no photo; swipe it up to turn it into a small bubble",
+    "Drag the bubble anywhere and it sticks to the edge; drop it on the × at the bottom to remove it",
+    "Telegram next to WhatsApp on a person's page",
+    "Fix: Answer in the notification opens the call screen, and redial keeps going after the call ends"
+   ]
+  },
   {
    "code": 13,
    "version": "0.4.1",

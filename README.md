@@ -1,23 +1,23 @@
-# الهاتف النجدي 0.4.0
+# الهاتف النجدي 0.4.1
 
 تطبيق هاتف لأندرويد بالطراز النجدي: لوحة المفاتيح، والأخيرة، وجهات الاتصال، وشاشة المكالمة، والنافذة الصغيرة، وإعادة الاتصال إذا مشغول. يتحدث بنفسه من هالمستودع، وهذا اتصاله الوحيد بالإنترنت: ما يرسل شي، وكل شي يبقى في جوالك.
 
 **التنزيل:** [NajdyPhone.apk](NajdyPhone.apk) (أندرويد 12 وأحدث).
 
-بصمة SHA-256: `1564f18828c94e86416bfba707288bc07ed96c41f31110c246d63cedd0d085d3`
+بصمة SHA-256: `a3485dd6a77ea899c40b979012f3e84b76715aa942e3b0b8647851c8a63bbc76`
 
-## الجديد في 0.4.0
-- يتحدث بنفسه من GitHub: نافذة لما تطلع نسخة جديدة، وتحديث تلقائي على الواي فاي ما يصير وأنت في مكالمة. الإعدادات › عن التطبيق
-- الإنترنت للتحديث بس: يقرا رقم آخر نسخة وينزّل التطبيق، وما يرسل شي من جوالك
+## الجديد في 0.4.1
+- إصلاح: أزرار الاختيار في الإعدادات (الشريحة والسحب وغيرها) صارت تستجيب وتحفظ اختيارك
+- صفوف الإعدادات والرسائل صارت من مكتبة الطراز النجدي
 
 ---
 
-# Najdy Phone 0.4.0
+# Najdy Phone 0.4.1
 
 A Najdi-style Android phone app: keypad, recents, contacts, call screen, small popup and redial when busy. It updates itself from this repository, its only internet use: it sends nothing, and everything stays on your phone.
 Download: [NajdyPhone.apk](NajdyPhone.apk) (Android 12+).
 
-- Updates itself from GitHub: a prompt when a new version is out, and automatic updates on Wi-Fi that never run during a call. Settings › About
-- Internet is for updates only: it reads the latest version number and downloads the app, and sends nothing from your phone
+- Fix: the choice buttons in settings (SIM, swipe and others) respond and save your pick again
+- Settings rows and messages now come from the Najdi style library
 
 All rights reserved.

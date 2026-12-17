@@ -1,10 +1,22 @@
 {
- "code": 12,
- "version": "0.4.0",
+ "code": 13,
+ "version": "0.4.1",
  "apk": "NajdyPhone.apk",
- "sha256": "1564f18828c94e86416bfba707288bc07ed96c41f31110c246d63cedd0d085d3",
- "size": 3590103,
+ "sha256": "a3485dd6a77ea899c40b979012f3e84b76715aa942e3b0b8647851c8a63bbc76",
+ "size": 3590795,
  "releases": [
+  {
+   "code": 13,
+   "version": "0.4.1",
+   "ar": [
+    "إصلاح: أزرار الاختيار في الإعدادات (الشريحة والسحب وغيرها) صارت تستجيب وتحفظ اختيارك",
+    "صفوف الإعدادات والرسائل صارت من مكتبة الطراز النجدي"
+   ],
+   "en": [
+    "Fix: the choice buttons in settings (SIM, swipe and others) respond and save your pick again",
+    "Settings rows and messages now come from the Najdi style library"
+   ]
+  },
   {
    "code": 12,
    "version": "0.4.0",

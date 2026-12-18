@@ -1,29 +1,33 @@
-# الهاتف النجدي 0.4.2
+# الهاتف النجدي 0.5.0
 
 تطبيق هاتف لأندرويد بالطراز النجدي: لوحة المفاتيح، والأخيرة، وجهات الاتصال، وشاشة المكالمة، والنافذة الصغيرة، وإعادة الاتصال إذا مشغول. يتحدث بنفسه من هالمستودع، وهذا اتصاله الوحيد بالإنترنت: ما يرسل شي، وكل شي يبقى في جوالك.
 
 **التنزيل:** [NajdyPhone.apk](NajdyPhone.apk) (أندرويد 12 وأحدث).
 
-بصمة SHA-256: `e83168d27a69e8660f1b8fd91521168290486b2c305b74f30ad66a1f4bd8d80a`
+بصمة SHA-256: `755ea1b728194b83a6398207f53469e7da5ff7d0c6e3495bfc867182f430597a`
 
-## الجديد في 0.4.2
-- المكالمة الواردة صارت تفتح الشاشة كاملة والجوال مفتوح (مثل سامسونج)، والبطاقة الصغيرة صارت خيار
-- النافذة الصغيرة صارت بطاقة مرتبة بالاسم بدون صورة، تسحبها لفوق فتصير دائرة صغيرة
-- الدائرة تنسحب لأي مكان وتلصق بالطرف، وتشيلها بسحبها على علامة × تحت
-- تيليقرام جنب واتساب في صفحة الشخص
-- إصلاح: زر الرد في الإشعار يفتح شاشة المكالمة، وإعادة الاتصال ما توقف بعد ما تخلص المكالمة
+## الجديد في 0.5.0
+- شريط بحث في الأخيرة يبحث في السجل وجهات الاتصال
+- إصلاح: الشاشة الكاملة والجوال مقفل، والتطبيق ينبهك لو إذنها مقفول، وتشتغل مع وضع عدم الإزعاج
+- إشعار المكالمة صار يطلع (كان أندرويد يرفضه)، وعلامة المكالمة فوق في الشريط
+- المحظور بصمت والأرقام الغريبة: إشعار هادي بس بدون شاشة
+- ذكّرني أرد عليه، وإنهاء الحالية والرد، وزر تصغير في شاشة المكالمة
+- الاتصال السريع (ضغطة طويلة على رقم)، والمفضلة فوق اللوحة، وملاحظة على جهة الاتصال تطلع وقت المكالمة
+- إصلاحات: الحظر المؤقت ينفك في وقته، إشعارات الفايتة تنمسح، سجل الشخص كامل، وتطبيق أخف
 
 ---
 
-# Najdy Phone 0.4.2
+# Najdy Phone 0.5.0
 
 A Najdi-style Android phone app: keypad, recents, contacts, call screen, small popup and redial when busy. It updates itself from this repository, its only internet use: it sends nothing, and everything stays on your phone.
 Download: [NajdyPhone.apk](NajdyPhone.apk) (Android 12+).
 
-- Incoming calls now open full screen while the phone is unlocked (like Samsung); the small card is an option
-- The small window is now a neat card with the name and no photo; swipe it up to turn it into a small bubble
-- Drag the bubble anywhere and it sticks to the edge; drop it on the × at the bottom to remove it
-- Telegram next to WhatsApp on a person's page
-- Fix: Answer in the notification opens the call screen, and redial keeps going after the call ends
+- Search bar in Recents that also searches contacts
+- Fix: full screen on the lock screen; the app warns if its permission is off and it works with Do Not Disturb
+- The call notification now shows (Android was rejecting it), with the call chip in the status bar
+- Silenced and unknown numbers: only a quiet notification, no screen
+- Remind me to call back, end current and answer, and a minimise button on the call screen
+- Speed dial (long-press a digit), favourites above the keypad, and a contact note shown during calls
+- Fixes: timed blocks lift on time, missed-call notifications clear, full per-person history, lighter app
 
 All rights reserved.
